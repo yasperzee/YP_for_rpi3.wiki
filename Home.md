@@ -2,19 +2,18 @@ Welcome to the YP_for_rpi3 wiki!
 
 # YoctoProject(YP) for Raspberry pi3 & UBUNTU
 ## UBUNTU 18.04 configuration for YP2.6 - THUD:
+## **Following list shows the required packages by function given a supported Ubuntu or Debian Linux distribution:**
 
-**Following list shows the required packages by function given a supported Ubuntu or Debian Linux distribution:**
+**_Essentials: Packages needed to build an image on a headless system:_**
 
-***
-      
-_**Essentials:** _Packages needed to build an image on a headless system:
-sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath \    
+$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath \    
 socat cpio python python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping
 
-_**Documentation:** _Packages needed if you are going to build out the Yocto Project documentation manuals:
+**_Documentation:_** Packages needed if you are going to build out the Yocto Project documentation manuals:
+
 $ sudo apt-get install make xsltproc docbook-utils fop dblatex xmlto
                        
-_**OpenEmbedded Self-Test **_(oe-selftest): Packages needed if you are going to run oe-selftest:
+**_OpenEmbedded Self-Test(oe-selftest): Packages needed if you are going to run oe-selftest:_**
 $ sudo apt-get install python-git
 
 
